@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: fixhub-be
+    runtime: node
+    buildCommand: pnpm build
+    startCommand: pnpm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FRONTEND_URL
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: DIRECT_URL
+        sync: false
